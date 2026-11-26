@@ -1,0 +1,1 @@
+# covariancia-e-correla-o-26-11-2026
